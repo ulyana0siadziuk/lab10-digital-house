@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local lab report
+/report/
+
+# служебные файлы
+AGENTS.md
+/test-results/
+/playwright-report/
+

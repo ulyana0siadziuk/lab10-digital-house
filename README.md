@@ -1,40 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# Digital House (ЛР №10, a11y / WCAG)
 
-## Getting Started
+Обеспечение веб-доступности ключевых компонентов интернет-магазина Digital House. Вариант 3.
 
-First, run the development server:
+## Что сделано
+
+1. **Модальное окно быстрого просмотра** (`QuickViewModal`):
+   - `role="dialog"`, `aria-modal="true"`, `aria-labelledby` / `aria-describedby`
+   - закрытие по **Esc** и клику по подложке
+   - **focus trap** (Tab / Shift+Tab не уходит из модалки)
+   - возврат фокуса на кнопку открытия после закрытия
+2. **Контраст цен** на карточках: цвет `#0a3d62` на белом (≥ WCAG AA 4.5:1).
+3. **Навигация / семантика**: skip-link, `<main>`, `aria-label` у иконок и навигации, осмысленные `alt`.
+
+## Запуск
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Открой http://localhost:3000/products — кнопка «Быстрый просмотр» на карточке товара.
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+## Проверка a11y
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
-
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
-
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+- Axe DevTools / Lighthouse Accessibility на `/products` (до/после).
+- Клавиатура: Tab по каталогу → «Быстрый просмотр» → Tab внутри модалки → Esc.

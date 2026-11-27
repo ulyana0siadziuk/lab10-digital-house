@@ -1,5 +1,5 @@
 {
-  "name": "lab7-digital-house",
+  "name": "lab10-digital-house",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,12 +9,15 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "next": "16.4.3",
+    "bootstrap": "^5.3.8",
+    "next": "^16.4.6",
+    "prop-types": "^15.8.1",
     "react": "19.3.0",
+    "react-bootstrap": "^2.10.10",
     "react-dom": "19.3.0"
   },
   "devDependencies": {
     "eslint": "^9",
-    "eslint-config-next": "16.4.3"
+    "eslint-config-next": "^16.4.6"
   }
 }

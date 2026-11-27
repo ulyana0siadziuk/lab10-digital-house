@@ -1,0 +1,22 @@
+.skipLink {
+  position: absolute;
+  left: 0.75rem;
+  top: -3rem;
+  z-index: 2000;
+  padding: 0.6rem 1rem;
+  background: #0a3d62;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 0 0 8px 8px;
+}
+
+.skipLink:focus {
+  top: 0;
+  outline: 3px solid #ffd43b;
+  outline-offset: 2px;
+}
+
+.main {
+  outline: none;
+}
